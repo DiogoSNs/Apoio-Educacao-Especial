@@ -8,6 +8,7 @@ Projeto desenvolvido para a disciplina de Desenvolvimento de Sistemas Web (UTFPR
 
 ## Repositório e Links de Produção
 - **Repositório GitHub:** https://github.com/DiogoSNs/Apoio-Educacao-Especial
+- **Site Frontend (Vercel):** https://apoio-educacao-especial.vercel.app/
 - **API Backend (Render - Swagger):** https://apoio-educacao-especial-api.onrender.com/docs
 
 ## Tema e Descrição do Sistema
